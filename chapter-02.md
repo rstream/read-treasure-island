@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 219 · [К оглавлению](index.html)
+**Статей:** 225 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -34,6 +34,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **a most horrible change came over his tallowy face** — его восковое лицо вдруг страшно изменилось.
 
 **a tremendous explosion of oaths** — страшный взрыв ругани, поток громких проклятий.
+
+**affairs** — дела. В начале главы *his affairs* — дела капитана, которые по-прежнему касались Джима и его семьи.
 
 **against my own will** — против собственной воли.
 
@@ -211,6 +213,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **hoist him upstairs** — с трудом поднять, втащить его наверх; *hoist* часто употребляется о подъёме груза.
 
+**holding up his mutilated hand** — подняв изувеченную руку, чтобы показать её.
+
 **hotly pursuing** — яростно преследующий, гонящийся по пятам.
 
 <h2 id="i" class="letter-heading">I <a href="#top" aria-label="Наверх">↑</a></h2>
@@ -239,7 +243,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **it rather added to my fears** — это ещё усилило мой страх.
 
-**it was no affair of mine** — это было не моё дело.
+**it was no affair of mine** — это меня не касалось, это было не моё дело.
 
 **it was plain from the first** — с самого начала было ясно.
 
@@ -265,7 +269,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **looked mistily about him** — мутным, затуманенным взглядом посмотрел вокруг.
 
-**looked relieved** — выглядел успокоившимся, с облегчением.
+**looked relieved** — по нему было видно, что ему полегчало.
 
 **loosened the blade in the sheath** — слегка высвободил клинок в ножнах, чтобы легче было его выхватить.
 
@@ -363,6 +367,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **retired into the bar** — удалился в помещение за стойкой трактира.
 
+**returned the other** — ответил собеседник. В диалоге *returned* вводит ответную реплику.
+
 **rid us at last of the captain** — избавили нас наконец от капитана; *rid … of* — избавить от кого-либо.
 
 **ripped up the captain’s sleeve** — распорол рукав капитана.
@@ -405,6 +411,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **spy-glass** — подзорная труба.
 
+**stood staring at the signboard** — стоял, не отрывая взгляда от вывески.
+
 **streaming blood from the left shoulder** — истекая кровью из левого плеча.
 
 **strode off** — зашагал прочь широким шагом; далее *in strode the captain* — «капитан вошёл широким шагом».
@@ -421,6 +429,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **talons** — когти; здесь грубовато о потерянных пальцах.
 
+**That was never Bill’s way** — У Билла так не водилось. Он привык, чтобы его слушались с первого раза.
+
 **the broad skirts of the old blue coat** — широкие полы старого синего сюртука; *skirts* здесь — нижние части мужской одежды.
 
 **the evil one** — дьявол, нечистый.
@@ -433,7 +443,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **this’ll be as good as drink to my mate Bill** — моему приятелю Биллу это будет так же приятно, как выпивка; так незнакомец говорит о предстоящей встрече.
 
-**though not, as you will see, of his affairs** — хотя, как вы увидите, не от связанных с ним дел; после *not* подразумевается «не избавили нас».
+**though not, as you will see, of his affairs** — хотя, как вы увидите, от его дел нам избавиться не удалось. Слова *rid us … of* («избавили нас от») относятся и к капитану, и к его делам.
 
 **tightly shut** — крепко стиснутые; здесь о зубах.
 
@@ -482,6 +492,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **with drawn cutlasses** — с обнажёнными саблями.
 
 **with great spirit** — с большой живостью, выразительно; здесь о рисунке.
+
+**with much trouble** — с большим трудом. Речь о том, каких усилий стоило поднять капитана наверх.
 
 **without paying much regard to** — почти не обращая внимания на.
 
