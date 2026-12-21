@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 245 · [К оглавлению](index.html)
+**Статей:** 248 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -14,6 +14,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="a" class="letter-heading">A <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **a clash of steel** — лязг стали, звон скрестившихся клинков.
+
+**a cry of pain** — вскрик боли.
 
 **a cut on one cheek** — шрам от пореза на одной щеке.
 
@@ -169,6 +171,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **gallows** — виселица; слово оканчивается на *-s*, даже когда речь об одной виселице.
 
+**gasp** — резкий, судорожный вдох от испуга. Полный оборот *made a sort of gasp* см. [под M](#m).
+
 **get away from here** — убраться отсюда, уехать прочь.
 
 **getting in my own way** — сам себе мешая, суетясь и путаясь в собственных действиях.
@@ -204,6 +208,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **he had the look of a man who sees a ghost** — вид у него был такой, будто он увидел привидение.
 
 **He sank daily** — он слабел с каждым днём; здесь о состоянии больного отца.
+
+**He was breathing very loud and hard** — он дышал очень шумно и тяжело.
 
 **heavy gales** — жестокие бури. Слово *heavy* здесь указывает на силу ветра.
 
@@ -301,7 +307,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 <h2 id="m" class="letter-heading">M <a href="#top" aria-label="Наверх">↑</a></h2>
 
-**made a sort of gasp** — как-то судорожно ахнул, сдавленно вдохнул.
+**made a sort of gasp** — у него вырвалось что-то вроде сдавленного «ах». Словами *a sort of* Джим передаёт, как ему послышался этот звук.
 
 **make an effort** — постарайтесь, соберитесь с силами.
 
