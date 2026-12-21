@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 248 · [К оглавлению](index.html)
+**Статей:** 251 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -81,6 +81,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **backed along with me** — пятился вместе со мной.
 
+**bade me go** — велел мне уйти. *Bade* — прошедшее время от *bid* («велеть»). После *me* глагол *go* стоит без *to*. Вся фраза — [под H](#h).
+
 **basin** — таз, миска; здесь сосуд для крови.
 
 **beheld** — увидел, узрел; литературное прошедшее время *behold*.
@@ -108,6 +110,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **by the arm** — за руку, под руку; доктор уводит Джима с собой.
 
 <h2 id="c" class="letter-heading">C <a href="#top" aria-label="Наверх">↑</a></h2>
+
+**called me back** — окликнул меня, велев вернуться.
 
 **came running downstairs** — сбежала вниз по лестнице.
 
@@ -199,7 +203,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **have one eye on his old shipmate** — одним глазом следить за своим старым товарищем.
 
-**He bade me go** — он велел мне уйти; *bade* — прошедшее время *bid* в значении «велеть».
+**He bade me go and leave the door wide open** — он велел мне уйти и оставить дверь открытой настежь.
 
 **he had a smack of the sea about him** — в нём всё же чувствовалось что-то морское; *a smack of* — оттенок, налёт чего-либо.
 
@@ -278,6 +282,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **jaws** — челюсти.
 
 **just inside the inn door** — сразу за порогом трактира, с внутренней стороны двери.
+
+**just you run upstairs to your husband** — ступайте-ка наверх к мужу. Так доктор обращается к миссис Хокинс.
 
 <h2 id="k" class="letter-heading">K <a href="#top" aria-label="Наверх">↑</a></h2>
 
