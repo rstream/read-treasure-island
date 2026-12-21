@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 233 · [К оглавлению](index.html)
+**Статей:** 237 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -197,6 +197,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **he had taken quite a fancy to me** — я ему очень приглянулся.
 
+**he had the look of a man who sees a ghost** — вид у него был такой, будто он увидел привидение.
+
 **He sank daily** — он слабел с каждым днём; здесь о состоянии больного отца.
 
 **heavy gales** — жестокие бури. Слово *heavy* здесь указывает на силу ветра.
@@ -278,6 +280,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **lapping softly on the stones** — тихо плещущиеся о камни; здесь о небольших волнах.
 
 **laying the breakfast-table** — накрывал стол к завтраку.
+
+**leer** — неприятный, лукавый взгляд. Так незнакомец смотрит на Джима, расспрашивая его о Билле.
 
 **looked mistily about him** — мутным, затуманенным взглядом посмотрел вокруг.
 
@@ -475,6 +479,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **trebly worthless life** — трижды никчёмную жизнь; усиленное презрительное выражение доктора.
 
+**turn so old and sick** — так постареть и осунуться на глазах.
+
 **turned the big rock** — обогнул большую скалу.
 
 <h2 id="u" class="letter-heading">U <a href="#top" aria-label="Наверх">↑</a></h2>
@@ -503,13 +509,15 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **wide open** — настежь, широко открытая; здесь о двери.
 
-**with a kind of leer** — с какой-то неприятной, хитрой усмешкой.
+**with a kind of leer** — с какой-то лукавой усмешкой. Слова *a kind of* передают впечатление Джима от взгляда незнакомца.
 
 **with drawn cutlasses** — с обнажёнными саблями.
 
 **with great spirit** — с большой живостью, выразительно; здесь о рисунке.
 
 **with much trouble** — с большим трудом. Речь о том, каких усилий стоило поднять капитана наверх.
+
+**without looking to the right or left** — не глядя по сторонам.
 
 **without paying much regard to** — почти не обращая внимания на.
 
