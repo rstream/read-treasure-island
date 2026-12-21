@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 251 · [К оглавлению](index.html)
+**Статей:** 270 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -27,9 +27,9 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **a happy relief for us** — большое облегчение для нас.
 
-**a low gattling** — тихое невнятное бормотание; так напечатано в PDF, вероятно опечатка вместо *gabbling*.
+**a low gattling** — тихое невнятное бормотание; в PDF напечатано *gattling*, вероятно, вместо *gabbling*. См. также [под G](#g).
 
-**a lump in the throat** — комок в горле; здесь от страха.
+**a lump in the throat** — комок в горле; здесь от страха. См. также [под L](#l).
 
 **a mighty pleasant way with him** — «чрезвычайно приятные манеры»; сказано насмешливо о грубом капитане.
 
@@ -62,6 +62,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **an unmistakable frown** — явно недовольное, нахмуренное выражение лица.
 
 **and an end of it!** — и на этом конец! Хватит об этом!
+
+**And with that** — и с этими словами; затем, сразу после этого. Связывает реплику или действие со следующим поступком.
 
 **as ever was** — самый настоящий, тот самый; разговорное усиление: «я и есть тот самый».
 
@@ -117,9 +119,13 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **caught himself with one hand against the wall** — удержался от падения, опершись одной рукой о стену.
 
+**chine** — хребет, позвоночник; старинное слово. Весь оборот об ударе саблей — [под W](#w).
+
 **cleared the hilt of his cutlass** — освободил рукоять своей абордажной сабли.
 
 **come for to see his old shipmate** — пришёл повидать своего старого товарища по плаванию; *for to* — старинное «чтобы».
+
+**could hear nothing but** — слышал только; дальше речь о невнятном бормотании.
 
 **cove** — небольшая бухта, заливчик.
 
@@ -128,6 +134,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="d" class="letter-heading">D <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **Dear, deary me** — Боже мой, батюшки! Восклицание тревоги и огорчения.
+
+**did my best to listen** — изо всех сил старался прислушаться.
 
 **disappeared over the edge of the hill** — скрылся за гребнем холма.
 
@@ -169,6 +177,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **frosty** — морозное.
 
+**fugitive** — беглец, убегающий; здесь человек, спасающийся от погони.
+
 <h2 id="g" class="letter-heading">G <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **gales** — штормовые ветры, бури.
@@ -177,7 +187,11 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **gasp** — резкий, судорожный вдох от испуга. Полный оборот *made a sort of gasp* см. [под M](#m).
 
+**gattling** — невнятное бормотание; в PDF, вероятно, опечатка вместо *gabbling*. Полный оборот *a low gattling* — [под A](#a).
+
 **get away from here** — убраться отсюда, уехать прочь.
+
+**get behind the door** — спрячемся за дверью; здесь после *we’ll* — предложение вместе укрыться за открытой дверью.
 
 **getting in my own way** — сам себе мешая, суетясь и путаясь в собственных действиях.
 
@@ -255,11 +269,13 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **I stake my wig** — готов поставить на кон свой парик, ручаюсь; доктор выражает полную уверенность.
 
-**If it comes to swinging, swing all** — если уж дело дойдёт до виселицы, пусть повесят всех; *swing* здесь — «болтаться в петле».
+**If it comes to swinging, swing all, say I** — если уж дойдёт до виселицы, пусть повесят всех, вот что я скажу. *Comes to* — «дойдёт до», *swing* — «быть повешенным»; *swing all* — сокращённое «пусть все будут повешены».
 
 **if that be your name** — если вас и вправду так зовут; *be* — старинная сослагательная форма.
 
 **if you please** — с твоего позволения, будь добр; формула вежливости.
+
+**in a lump** — все вместе, одной кучей; здесь стул и стол опрокинулись разом. Полный оборот — [под W](#w).
 
 **in drink** — под хмельком, в пьяном виде.
 
@@ -287,6 +303,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 <h2 id="k" class="letter-heading">K <a href="#top" aria-label="Наверх">↑</a></h2>
 
+**keep him quiet awhile** — обеспечить ему покой на некоторое время; доктор говорит о состоянии капитана после кровопускания.
+
 **kept hanging about** — продолжал слоняться, не уходил; здесь задержался у входа.
 
 **kept swallowing** — всё время сглатывал.
@@ -308,6 +326,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **looked relieved** — по нему было видно, что ему полегчало.
 
 **loosened the blade in the sheath** — слегка сдвинул клинок в ножнах.
+
+**lump** — комок; в *a lump in the throat* — «комок в горле» ([под A](#a)). В *went over in a lump* — «вместе, одной кучей» ([под W](#w)).
 
 **lying full length** — лежащий вытянувшись во весь рост.
 
@@ -336,6 +356,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="n" class="letter-heading">N <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **napkin** — салфетка; здесь та, которую Джим держит, накрывая стол.
+
+**next to the door** — рядом с дверью, ближе к выходу; здесь о месте за столом.
 
 **No more wounded than you or I** — ранен не больше, чем мы с вами, то есть вовсе не ранен.
 
@@ -449,6 +471,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **snort of indignation** — возмущённое фырканье.
 
+**so as to have one eye on his old shipmate** — так, чтобы одним глазом следить за своим старым товарищем; *so as to* — «чтобы».
+
 **So saying** — с этими словами.
 
 **sonny** — сынок, малый; фамильярное обращение взрослого к мальчику.
@@ -459,6 +483,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **spy-glass** — подзорная труба.
 
+**stepped out myself into the road** — сам вышел на дорогу; *out* передаёт движение из трактира наружу.
+
 **stood staring at the signboard** — стоял, не отрывая взгляда от вывески.
 
 **streaming blood from the left shoulder** — истекая кровью из левого плеча.
@@ -467,7 +493,9 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **sure enough** — и вправду, как и следовало ожидать.
 
-**swinging** — покачивающаяся; здесь сабля под полами сюртука. В *If it comes to swinging* — «если дело дойдёт до повешения».
+**swing all, say I** — пусть повесят всех, вот что я скажу; *all* — «все», а *say I* — «говорю я» с обратным порядком слов. Вся реплика — [под I](#i).
+
+**swinging** — покачивающаяся — о сабле при ходьбе; в *If it comes to swinging* — «если дойдёт до повешения». Вся реплика — [под I](#i).
 
 <h2 id="t" class="letter-heading">T <a href="#top" aria-label="Наверх">↑</a></h2>
 
@@ -484,6 +512,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **the evil one** — дьявол, нечистый.
 
 **the former** — первый из двух упомянутых; здесь убегающий незнакомец.
+
+**the name of rum for you is death** — для вас ром означает смерть; доктор предупреждает, что пить капитану смертельно опасно.
 
 **the voices began to grow higher** — голоса стали громче, собеседники начали говорить на повышенных тонах.
 
@@ -505,6 +535,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **to this day** — по сей день, до сих пор.
 
+**took a step nearer** — сделал шаг ближе, шагнул к нему.
+
 **trebly worthless life** — трижды никчёмную жизнь; усиленное презрительное выражение доктора.
 
 **turn so old and sick** — так постареть и осунуться на глазах.
@@ -525,9 +557,13 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **was little likely to see the spring** — вряд ли доживёт до весны; *see* здесь — «дожить до».
 
+**was out walking** — ушёл прогуляться, был на прогулке; *out* указывает, что капитана нет в трактире.
+
 **we have seen a sight of times** — немало мы с тобой повидали; *a sight of* — просторечное «много».
 
-**went over in a lump** — разом опрокинулись, рухнули вместе; здесь о стуле и столе.
+**we raised his head** — мы приподняли ему голову; здесь Джим и мать действуют вдвоём.
+
+**went over in a lump** — разом опрокинулись, рухнули вместе; подлежащее — *the chair and table*, «стул и стол». *Went over* — «опрокинулись», *in a lump* — «все вместе, одной кучей».
 
 **We’ll put it** — допустим, предположим.
 
@@ -544,6 +580,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **with great spirit** — с большой живостью, выразительно; здесь о рисунке.
 
 **with much trouble** — с большим трудом. Речь о том, каких усилий стоило поднять капитана наверх.
+
+**with that** — с этими словами, вслед за этим; вводит действие, немедленно следующее за репликой.
 
 **without looking to the right or left** — не глядя по сторонам.
 
