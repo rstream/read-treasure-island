@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 237 · [К оглавлению](index.html)
+**Статей:** 240 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -32,6 +32,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **a mighty pleasant way with him** — «чрезвычайно приятные манеры»; сказано насмешливо о грубом капитане.
 
 **a most horrible change came over his tallowy face** — его восковое лицо вдруг страшно изменилось.
+
+**a son of my own** — у меня у самого есть сын. Так незнакомец говорит о своём сыне, сравнивая его с Джимом.
 
 **a tremendous explosion of oaths** — страшный взрыв ругани, поток громких проклятий.
 
@@ -195,7 +197,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **he had a smack of the sea about him** — в нём всё же чувствовалось что-то морское; *a smack of* — оттенок, налёт чего-либо.
 
-**he had taken quite a fancy to me** — я ему очень приглянулся.
+**he had taken quite a fancy to me** — я ему очень приглянулся. *Quite* усиливает симпатию, а *to me* указывает, к кому её почувствовал незнакомец.
 
 **he had the look of a man who sees a ghost** — вид у него был такой, будто он увидел привидение.
 
@@ -232,6 +234,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="i" class="letter-heading">I <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **I clear my conscience** — я очистил свою совесть, мой долг выполнен; доктор считает, что достаточно ясно предупредил.
+
+**I felt sorry to see him** — мне было жаль смотреть на него. Джим сочувствует капитану, заметив, как тот изменился в лице.
 
 **I have drawn blood enough** — я выпустил достаточно крови; здесь о кровопускании.
 
@@ -374,6 +378,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **puzzled me** — озадачил меня.
 
 <h2 id="q" class="letter-heading">Q <a href="#top" aria-label="Наверх">↑</a></h2>
+
+**quite a fancy to me** — большая симпатия ко мне. Полный оборот с глаголом см. [под H](#h).
 
 **quite unsteadied** — совсем растерявшийся, выбитый из колеи.
 
