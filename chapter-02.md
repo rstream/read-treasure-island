@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 225 · [К оглавлению](index.html)
+**Статей:** 229 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -117,6 +117,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **Dear, deary me** — Боже мой, батюшки! Восклицание тревоги и огорчения.
 
+**disappeared over the edge of the hill** — скрылся за гребнем холма.
+
 **dragged you headforemost out of the grave** — вытащил вас из могилы головой вперёд; образно «спас от смерти», *headforemost* — головой вперёд.
 
 <h2 id="e" class="letter-heading">E <a href="#top" aria-label="Наверх">↑</a></h2>
@@ -157,6 +159,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 <h2 id="g" class="letter-heading">G <a href="#top" aria-label="Наверх">↑</a></h2>
 
+**gales** — штормовые ветры, бури.
+
 **gallows** — виселица; слово оканчивается на *-s*, даже когда речь об одной виселице.
 
 **get away from here** — убраться отсюда, уехать прочь.
@@ -193,11 +197,13 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **He sank daily** — он слабел с каждым днём; здесь о состоянии больного отца.
 
-**heavy gales** — сильные штормовые ветры.
+**heavy gales** — жестокие бури. Слово *heavy* здесь указывает на силу ветра.
 
 **Here’s luck** — На счастье! На удачу! Надпись на татуировке.
 
 **hilltops** — вершины холмов.
+
+**his breath hanging like smoke** — пар от его дыхания висел в воздухе, словно дым.
 
 **his colour changed** — он изменился в лице; здесь от нового испуга.
 
@@ -324,6 +330,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **Once out upon the road** — как только он оказался на дороге; в обороте пропущено «он был».
 
 **one last tremendous cut** — один последний страшный рубящий удар.
+
+**only touching the hilltops** — едва освещая вершины холмов. Так описаны первые лучи низкого зимнего солнца.
 
 **opened a vein** — вскрыл вену, пустил кровь; описана принятая тогда практика кровопускания.
 
