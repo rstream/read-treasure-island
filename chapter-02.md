@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 229 · [К оглавлению](index.html)
+**Статей:** 233 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -102,6 +102,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **by the arm** — за руку, под руку; доктор уводит Джима с собой.
 
 <h2 id="c" class="letter-heading">C <a href="#top" aria-label="Наверх">↑</a></h2>
+
+**came running downstairs** — сбежала вниз по лестнице.
 
 **caught himself with one hand against the wall** — удержался от падения, опершись одной рукой о стену.
 
@@ -213,6 +215,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **his glance fell upon me** — его взгляд упал на меня.
 
+**his head fell back on the pillow** — его голова откинулась на подушку.
+
 **his mind was still running upon** — он всё ещё думал о, мысленно возвращался к.
 
 **hoar-frost** — иней, белый морозный налёт.
@@ -256,6 +260,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="j" class="letter-heading">J <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **jaws** — челюсти.
+
+**just inside the inn door** — сразу за порогом трактира, с внутренней стороны двери.
 
 <h2 id="k" class="letter-heading">K <a href="#top" aria-label="Наверх">↑</a></h2>
 
@@ -393,6 +399,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **seafaring men** — моряки, люди, ходящие в море.
 
+**seaward** — в сторону открытого моря, от берега.
+
 **set out down the beach** — отправился вдоль берега.
 
 **shipmate** — товарищ по плаванию, морской товарищ.
@@ -461,7 +469,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **to be sure** — конечно, разумеется; в рассказе также «правда, это-то я сделал».
 
-**to seaward** — в сторону моря, в открытое море.
+**to seaward** — в сторону открытого моря. Здесь *shining far to seaward* — «освещая море далеко от берега».
 
 **to this day** — по сей день, до сих пор.
 
