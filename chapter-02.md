@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 270 · [К оглавлению](index.html)
+**Статей:** 278 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -169,13 +169,17 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **forearm** — предплечье, часть руки от локтя до запястья.
 
-**fouled the tap** — испортил разливной кран; здесь Джим в растерянности не справился с краном бочки.
+**fouled the tap** — напутал с разливным краном, не сумел сразу налить ром; Джим действует неловко от волнения. *Tap* — кран бочки; точная причина заминки не описана.
 
 **frame** — рама, обрамление; здесь у вывески.
+
+**frightened himself** — сам был испуган; *himself* подчёркивает, что незнакомец тоже боится, хотя старается держаться уверенно.
 
 **fronted us** — повернулся к нам лицом.
 
 **frosty** — морозное.
+
+**frown** — нахмуренное, недовольное выражение лица. Полное сочетание *an unmistakable frown* — [под A](#a).
 
 **fugitive** — беглец, убегающий; здесь человек, спасающийся от погони.
 
@@ -193,7 +197,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **get behind the door** — спрячемся за дверью; здесь после *we’ll* — предложение вместе укрыться за открытой дверью.
 
-**getting in my own way** — сам себе мешая, суетясь и путаясь в собственных действиях.
+**getting in my own way** — сам себе мешая, суетясь и путаясь в собственных действиях; Джим пытается налить ром, но от волнения всё делает неловко.
 
 **getting more at his ease** — чувствуя себя всё свободнее, осмелев.
 
@@ -269,6 +273,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **I stake my wig** — готов поставить на кон свой парик, ручаюсь; доктор выражает полную уверенность.
 
+**I was quite unsteadied by all that had fallen out** — я был совершенно выбит из колеи всем случившимся; *unsteadied* — «потрясён, растерян», *had fallen out* — «произошло».
+
 **If it comes to swinging, swing all, say I** — если уж дойдёт до виселицы, пусть повесят всех, вот что я скажу. *Comes to* — «дойдёт до», *swing* — «быть повешенным»; *swing all* — сокращённое «пусть все будут повешены».
 
 **if that be your name** — если вас и вправду так зовут; *be* — старинная сослагательная форма.
@@ -286,6 +292,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **in spite of his wound** — несмотря на свою рану.
 
 **In the meantime** — тем временем.
+
+**indignation** — возмущение, негодование. В *a loud snort of indignation* — «громкое возмущённое фырканье».
 
 **it rather added to my fears** — это ещё усилило мой страх.
 
@@ -419,13 +427,15 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **quite a fancy to me** — большая симпатия ко мне. Полный оборот с глаголом см. [под H](#h).
 
-**quite unsteadied** — совсем растерявшийся, выбитый из колеи.
+**quite unsteadied** — совсем растерявшийся, совершенно выбитый из колеи; *quite* здесь усиливает состояние. О Джиме, который после схватки разбивает стакан и путается с краном бочки. Само слово — [под U](#u).
 
 <h2 id="r" class="letter-heading">R <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **raise himself** — приподняться, привстать.
 
 **reeled a little** — слегка пошатнулся.
+
+**relieved** — почувствовавший облегчение; здесь капитан успокоился, увидев Джима. Оборот *looked relieved* — [под L](#l).
 
 **retired into the bar** — удалился в помещение за стойкой трактира.
 
@@ -505,11 +515,15 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **talons** — когти; здесь грубовато о потерянных пальцах.
 
+**tap** — разливной кран бочки с ромом. Оборот *fouled the tap* — [под F](#f).
+
 **That was never Bill’s way** — У Билла так не водилось. Он привык, чтобы его слушались с первого раза.
 
 **the broad skirts of the old blue coat** — широкие полы старого синего сюртука; *skirts* здесь — нижние части мужской одежды.
 
 **the evil one** — дьявол, нечистый.
+
+**The expression of his face** — выражение его лица; здесь неприятное выражение лица незнакомца, когда он говорит о встрече с Биллом.
 
 **the former** — первый из двух упомянутых; здесь убегающий незнакомец.
 
@@ -546,6 +560,8 @@ title: Chapter II — Black Dog Appears and Disappears
 <h2 id="u" class="letter-heading">U <a href="#top" aria-label="Наверх">↑</a></h2>
 
 **uneasy and alarmed** — встревоженный, испуганный.
+
+**unsteadied** — выбитый из колеи, растерявшийся; здесь Джим потрясён случившимся и от волнения действует неловко. Оборот *quite unsteadied* — [под Q](#q).
 
 **upon my word** — честное слово, право же.
 
