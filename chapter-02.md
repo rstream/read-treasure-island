@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 240 · [К оглавлению](index.html)
+**Статей:** 244 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -91,6 +91,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **bitter cold** — люто холодная; здесь о зиме.
 
+**blade** — клинок сабли.
+
 **bless his old ’art** — благослови его Бог, старину! Здесь притворно сердечное восклицание; *’art* = *heart*, буквально «его старое сердце».
 
 **bold and big** — смелый и громкий, внушительный; таким незнакомец старался сделать свой голос.
@@ -109,7 +111,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **caught himself with one hand against the wall** — удержался от падения, опершись одной рукой о стену.
 
-**cleared the hilt of his cutlass** — освободил рукоять своей сабли, чтобы за неё можно было сразу схватиться.
+**cleared the hilt of his cutlass** — освободил рукоять своей абордажной сабли.
 
 **come for to see his old shipmate** — пришёл повидать своего старого товарища по плаванию; *for to* — старинное «чтобы».
 
@@ -209,6 +211,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **hilltops** — вершины холмов.
 
+**hilt** — рукоять сабли, эфес. Весь оборот *cleared the hilt of his cutlass* — [под C](#c).
+
 **his breath hanging like smoke** — пар от его дыхания висел в воздухе, словно дым.
 
 **his colour changed** — он изменился в лице; здесь от нового испуга.
@@ -291,7 +295,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **looked relieved** — по нему было видно, что ему полегчало.
 
-**loosened the blade in the sheath** — слегка высвободил клинок в ножнах, чтобы легче было его выхватить.
+**loosened the blade in the sheath** — слегка сдвинул клинок в ножнах.
 
 **lying full length** — лежащий вытянувшись во весь рост.
 
@@ -413,11 +417,15 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **set out down the beach** — отправился вдоль берега.
 
+**sheath** — ножны, в которых носят саблю.
+
 **shipmate** — товарищ по плаванию, морской товарищ.
 
 **showed a wonderful clean pair of heels** — необычайно проворно удрал, показал пятки; устойчивое выражение о быстром бегстве.
 
 **sich as sailed with him** — таких, кто плавал с ним; *sich* — диалектное *such*.
+
+**signboard** — вывеска трактира.
 
 **sitting sideways** — сидя боком.
 
