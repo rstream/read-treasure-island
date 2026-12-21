@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 244 · [К оглавлению](index.html)
+**Статей:** 245 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -417,7 +417,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **set out down the beach** — отправился вдоль берега.
 
-**sheath** — ножны, в которых носят саблю.
+**sheath** — ножны. В сочетании *in the sheath* — «в ножнах». Полный оборот *loosened the blade in the sheath* см. [под L](#l).
 
 **shipmate** — товарищ по плаванию, морской товарищ.
 
@@ -426,6 +426,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **sich as sailed with him** — таких, кто плавал с ним; *sich* — диалектное *such*.
 
 **signboard** — вывеска трактира.
+
+**sinewy** — жилистая, с проступающими сухожилиями. Здесь о руке капитана.
 
 **sitting sideways** — сидя боком.
 
