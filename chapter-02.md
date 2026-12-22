@@ -5,7 +5,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 # Chapter II — Black Dog Appears and Disappears
 
-**Статей:** 278 · [К оглавлению](index.html)
+**Статей:** 290 · [К оглавлению](index.html)
 
 <nav class="alphabet-nav" aria-label="Переход к букве">
   <a href="#a">A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#e">E</a><a href="#f">F</a><a href="#g">G</a><a href="#h">H</a><a href="#i">I</a><a href="#j">J</a><a href="#k">K</a><a href="#l">L</a><a href="#m">M</a><a href="#n">N</a><a href="#o">O</a><a href="#p">P</a><a href="#q">Q</a><a href="#r">R</a><a href="#s">S</a><a href="#t">T</a><a href="#u">U</a><a href="#w">W</a><a href="#y">Y</a>
@@ -59,7 +59,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **an oath that made me jump** — ругательство, от которого я вздрогнул; *oath* здесь — брань, *jump* — вздрогнуть от испуга.
 
-**an unmistakable frown** — явно недовольное, нахмуренное выражение лица.
+**an unmistakable frown** — явно недовольное, нахмуренное выражение лица; *unmistakable* — безошибочно узнаваемый, очевидный. Так капитан реагирует на доктора.
 
 **and an end of it!** — и на этом конец! Хватит об этом!
 
@@ -125,6 +125,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **come for to see his old shipmate** — пришёл повидать своего старого товарища по плаванию; *for to* — старинное «чтобы».
 
+**conscience** — совесть. В выражении *I clear my conscience* доктор говорит, что предупредил капитана и исполнил свой долг ([под I](#i)).
+
 **could hear nothing but** — слышал только; дальше речь о невнятном бормотании.
 
 **cove** — небольшая бухта, заливчик.
@@ -179,7 +181,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **frosty** — морозное.
 
-**frown** — нахмуренное, недовольное выражение лица. Полное сочетание *an unmistakable frown* — [под A](#a).
+**frown** — нахмуренное, недовольное выражение лица. Очнувшийся капитан хмурится, узнав доктора. Сочетание *an unmistakable frown* — [под A](#a).
 
 **fugitive** — беглец, убегающий; здесь человек, спасающийся от погони.
 
@@ -200,6 +202,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **getting in my own way** — сам себе мешая, суетясь и путаясь в собственных действиях; Джим пытается налить ром, но от волнения всё делает неловко.
 
 **getting more at his ease** — чувствуя себя всё свободнее, осмелев.
+
+**glance** — взгляд; в *his glance fell upon me* — «его взгляд упал на меня» ([под H](#h)).
 
 **go to your own place** — отправитесь туда, где вам место; здесь намёк на ад и библейские слова об Иуде (Деяния 1:25).
 
@@ -233,6 +237,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **He was breathing very loud and hard** — он дышал очень шумно и тяжело.
 
+**headforemost** — головой вперёд; в образном выражении о спасении от смерти — [под D](#d).
+
 **heavy gales** — жестокие бури. Слово *heavy* здесь указывает на силу ветра.
 
 **Here’s luck** — На счастье! На удачу! Надпись на татуировке.
@@ -246,6 +252,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **his colour changed** — он изменился в лице; здесь от нового испуга.
 
 **his death-hurt** — свою смертельную рану; старинное сочетание со значением «смертельное ранение».
+
+**his face a horrible colour** — лицо у него было страшного цвета; в оригинале пропущено *was*. Так Джим описывает лежащего без сознания капитана.
 
 **his former manner** — прежняя манера держаться.
 
@@ -271,7 +279,7 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **I have drawn blood enough** — я выпустил достаточно крови; здесь о кровопускании.
 
-**I stake my wig** — готов поставить на кон свой парик, ручаюсь; доктор выражает полную уверенность.
+**I stake my wig** — готов поставить на кон свой парик, ручаюсь; доктор выражает полную уверенность. *Stake* — поставить на кон, *wig* — парик ([под W](#w)).
 
 **I was quite unsteadied by all that had fallen out** — я был совершенно выбит из колеи всем случившимся; *unsteadied* — «потрясён, растерян», *had fallen out* — «произошло».
 
@@ -353,6 +361,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **mind you** — заметьте, имейте в виду; здесь строгое предупреждение.
 
+**mistily** — затуманенно, мутным взглядом; после кровопускания капитан смотрит вокруг. Вся фраза — [под L](#l).
+
 **motioned me to draw near** — жестом подозвал меня поближе.
 
 **Much I care** — Очень мне важно! Мне-то что! Ироническое «мне совершенно безразлично».
@@ -409,6 +419,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **paused** — остановился, замер в нерешительности.
 
+**peering** — пристально всматриваясь, выглядывая; незнакомец следит из-за угла. Оборот *peering round the corner* — [под P](#p).
+
 **peering round the corner** — всматриваясь, выглядывая из-за угла.
 
 **pick up a word or two** — разобрать одно-два слова на слух.
@@ -416,6 +428,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **pinching** — пронизывающее, обжигающее холодом; здесь об утре.
 
 **pointed out the rock** — указал на скалу.
+
+**precisely as I told you** — в точности как я вам и говорил; доктор напоминает капитану своё предупреждение.
 
 **Prophetic** — пророческий, предвещающий будущее; замечание доктора о рисунке.
 
@@ -473,11 +487,15 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **sinewy** — жилистая, с проступающими сухожилиями. Здесь о руке капитана.
 
+**sinewy arm** — жилистая, мускулистая рука; доктор обнажает руку капитана перед кровопусканием.
+
 **sitting sideways** — сидя боком.
 
 **sketch** — набросок, схематичный рисунок.
 
 **slammed the door behind him** — с силой захлопнул за собой дверь.
+
+**sneering** — насмехаясь, усмехаясь с презрением; о манере незнакомца. Оборот *half fawning, half sneering* — [под H](#h).
 
 **snort of indignation** — возмущённое фырканье.
 
@@ -492,6 +510,8 @@ title: Chapter II — Black Dog Appears and Disappears
 **spun round on his heel** — резко развернулся на каблуке.
 
 **spy-glass** — подзорная труба.
+
+**stake** — ставлю на кон, ручаюсь; здесь часть оборота *I stake my wig* ([под I](#i)).
 
 **stepped out myself into the road** — сам вышел на дорогу; *out* передаёт движение из трактира наружу.
 
@@ -561,6 +581,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **uneasy and alarmed** — встревоженный, испуганный.
 
+**unmistakable** — несомненный, безошибочно узнаваемый; здесь о явно недовольном выражении лица. Сочетание — [под A](#a).
+
 **unsteadied** — выбитый из колеи, растерявшийся; здесь Джим потрясён случившимся и от волнения действует неловко. Оборот *quite unsteadied* — [под Q](#q).
 
 **upon my word** — честное слово, право же.
@@ -589,6 +611,8 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **wide open** — настежь, широко открытая; здесь о двери.
 
+**wig** — парик. Выражение *I stake my wig* — «готов поставить на кон свой парик, ручаюсь» — см. [под I](#i).
+
 **with a kind of leer** — с какой-то лукавой усмешкой. Слова *a kind of* передают впечатление Джима от взгляда незнакомца.
 
 **with drawn cutlasses** — с обнажёнными саблями.
@@ -613,4 +637,4 @@ title: Chapter II — Black Dog Appears and Disappears
 
 **you’ve run me down** — ты меня выследил, разыскал.
 
-[К оглавлению](index.html) · [← Глава I](chapter-01.html) · [Наверх](#top)
+[К оглавлению](index.html) · [← Глава I](chapter-01.html) · [Глава III →](chapter-03.html) · [Наверх](#top)
